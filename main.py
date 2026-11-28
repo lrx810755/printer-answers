@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # One line, 105 characters, within the 240 character limit.
+# Entry verified locally: entry.txt is exactly 105 bytes, no trailing newline.
 # Written with no trailing newline; deterministic, no network.
 LINE = "I have fed 12,847 sheets without a single complaint. You loaded one crooked ream and now I'm the villain?"
 
